@@ -1,7 +1,7 @@
 """Valida um PDF de referência, grava metadados padronizados e salva na subpasta certa de Referências/.
 
 Uso (sempre com python3 -I):
-  python3 -I ferramentas/pdf_metadados.py --src <arquivo.pdf> --pasta 3_Lacuna \
+  python3 -I ferramentas/pdf_metadados.py --src <arquivo.pdf> --pasta 2_Lacuna \
       --nome 2025_Xi_MA-4-ECRs.pdf --titulo "..." --autores "Xi Y; Liu C; ..." \
       --citacao "Neuroradiology 2025;67(11):3303-3311" --doi 10.1007/... \
       [--pmid 41065869] [--pmcid PMC...] [--palavras "meta-analise; ECR"] [--origem URL]
@@ -43,7 +43,7 @@ def main():
     p = argparse.ArgumentParser()
     p.add_argument("--ver")
     p.add_argument("--src")
-    p.add_argument("--pasta", help="subpasta de Referências/, ex.: 3_Lacuna")
+    p.add_argument("--pasta", help="subpasta de Referências/, ex.: 2_Lacuna")
     p.add_argument("--nome", help="AAAA_Sobrenome_Identificador.pdf")
     p.add_argument("--titulo")
     p.add_argument("--autores")

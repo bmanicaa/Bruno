@@ -1,152 +1,93 @@
-REFERÊNCIAS FALTANTES — Projeto de pesquisa EAMM/HSDC
-Atualizado em 30/11/2026. Acompanha o arquivo "Esqueleto do projeto de pesquisa — Agente embólico na EAMM.md".
+REFERÊNCIAS FALTANTES — Embasamento do projeto EAMM/HSDC
+Atualizado em 01/12/2026. Acompanha a seção 6 do "Esqueleto do projeto de pesquisa — Agente embólico na EAMM.md".
+Só entram aqui os PDFs necessários para provar que a tese merece ser estudada. O resto virá da busca sistemática, se o projeto seguir.
 
-Salvar cada PDF na SUBPASTA indicada, com o NOME DE ARQUIVO indicado (os metadados serão gravados depois).
+Salvar cada PDF na SUBPASTA indicada, com o NOME DE ARQUIVO indicado, usando ferramentas/pdf_metadados.py.
 
 Acesso:
-  GRATUITO = acesso aberto; o download automático foi bloqueado, mas deve abrir no navegador.
+  GRATUITO = acesso aberto (PMC, revista ou página web).
   PAGO     = usar acesso institucional.
-Prioridade: A = necessário para escrever o projeto; B = necessário para a extração de dados; C = opcional.
+
+DOI, PMID e PMCID vieram da checagem anterior e ainda não foram conferidos no PubMed/Crossref nesta versão.
 
 
 ######## Referências/1_Problema-ECRs-principais/ ########
-(Os 6 ECRs grandes e a meta-análise de referência. Já na pasta: MAGIC-MT, EMPROTECT, Wong 2026.)
+(Já na pasta: Wong 2026, EMPROTECT, MAGIC-MT.)
 
-[A] 2024_Davies_EMBOLISE.pdf
+2024_Davies_EMBOLISE.pdf
     Adjunctive Middle Meningeal Artery Embolization for Subdural Hematoma
     DOI 10.1056/NEJMoa2313472 | PMID 39565988 | PAGO (NEJM)
 
-[A] 2025_Fiorella_STEM.pdf
+2025_Fiorella_STEM.pdf
     Embolization of the Middle Meningeal Artery for Chronic Subdural Hematoma
     DOI 10.1056/NEJMoa2409845 | PMID 39565980 | PAGO (NEJM)
 
-[A] 2026_Shankar_EMMA-Can.pdf
+2026_Shankar_EMMA-Can.pdf
     Management of Chronic Subdural Hematoma With Adjunctive Embolization of Middle Meningeal Artery: The EMMA-Can Randomized Clinical Trial
     DOI 10.1001/jama.2026.4910 | PMID 42060283 | PMC13378571 | GRATUITO (PMC)
 
-[A] 2026_Kellner_MEMBRANE.pdf
+2026_Kellner_MEMBRANE.pdf
     Middle Meningeal Artery Embolization With n-Butyl Cyanoacrylate in Patients With Chronic Subdural Hematoma: A Randomized Clinical Trial
     DOI 10.1001/jamaneurol.2026.1542 | PMID 42295790 | PMC13270299 | GRATUITO (PMC)
 
-[B] 2026_EMBOLISE2_resumo-ISC.pdf
-    EMBOLISE 2 (coorte não cirúrgica): resumo do ISC 2026 (Stroke, suplemento de resumos). Sem DOI; publicação completa pendente.
 
-
-######## Referências/1_Problema-ECRs-principais/Suplementos/ ########
-(Material de extração de dados; não são referências do texto. Já na pasta: MEMBRANE suplementos 1, 2 e 4.)
-
-[B] 2024_Davies_EMBOLISE-Suplemento.pdf    | NEJM Supplementary Appendix do EMBOLISE | PAGO
-[B] 2025_Fiorella_STEM-Suplemento.pdf      | NEJM Supplementary Appendix do STEM (reoperação desagregada, estratos) | PAGO
-[B] 2026_Shankar_EMMA-Can-Suplemento.pdf   | Suplemento do EMMA-Can (eTable 10: reoperação) | PMC13378571 | GRATUITO
-
-
-######## Referências/2_ECRs-menores-e-mistos/ ########
-(Fontes de dados da meta-análise; G-MEMBRANE e Lam também servem às comparações dentro do ensaio. Já na pasta: Lam, G-MEMBRANE.)
-
-[B] 2020_Ng_MMAE-PVA-piloto.pdf
-    Middle meningeal artery embolization as an adjuvant treatment to surgery for symptomatic chronic subdural hematoma: a pilot study assessing hematoma volume resorption
-    DOI 10.1136/neurintsurg-2019-015421 | PMID 31862830 | PAGO
-
-[B] 2025_Tavakkoli_DaMMET-preprint.pdf
-    Single-Center Randomized Controlled Trial of Middle Meningeal Artery Embolization for Chronic Subdural Hematoma
-    DOI 10.1101/2025.04.28.25323504 | GRATUITO (medRxiv)
-
-[B] 2025_Manzato_MMAE-nBCA.pdf
-    Comparative study between surgical drainage alone and adjuvant middle meningeal artery embolization with Histoacryl for the treatment and prevention of chronic subdural hematoma recurrence
-    DOI 10.1007/s00234-025-03632-y | PMID 40332599 | PAGO
-
-[B] 2024_Debs_MMAE-interina.pdf
-    Middle meningeal artery embolization following surgical evacuation of symptomatic chronic subdural hematoma improves outcomes, interim results of a prospective randomized trial
-    DOI 10.1016/j.jocn.2024.110783 | PMID 39137714 | PAGO
-
-
-######## Referências/3_Lacuna/ ########
+######## Referências/2_Lacuna/ ########
 (Tudo o que já foi feito sobre o agente. Pasta vazia no momento.)
 
-[A] 2025_Xi_MA-4-ECRs.pdf
+2025_Xi_MA-4-ECRs.pdf
     Meta-analysis of four phase III, Multicenter, randomized trials assessing the efficacy and safety of middle meningeal artery embolization for subdural hematoma
     DOI 10.1007/s00234-025-03792-x | PMID 41065869 | PAGO  <- o mais importante: confirmar se houve teste de interação
 
-[A] 2026_Mortezaei_MA-ECRs.pdf
-    Middle meningeal artery embolization versus standard of care for chronic subdural hematoma: Meta-analysis of randomized controlled trials
-    DOI 10.1177/19714009251389579 | PMID 41118661 | PMC12540358 | GRATUITO
-
-[A] 2025_Chen_MA-ECRs-AJNR.pdf
-    Middle Meningeal Artery Embolization for Nonacute Subdural Hematoma: A Meta-Analysis of Large Randomized Controlled Trials
-    DOI 10.3174/ajnr.A8781 | PMID 40204352 | PMC12633659 | GRATUITO
-
-[A] 2025_Mortezaei_MA-agentes-liquidos.pdf
+2025_Mortezaei_MA-agentes-liquidos.pdf
     Comparative analysis of Onyx, squid, and n-BCA in middle meningeal artery embolization for chronic subdural hematoma: a meta-analysis of randomized controlled trials
     DOI 10.1007/s00234-025-03651-9 | PMID 40392287 | PAGO
 
-[A] 2026_Palmiero_RS-agentes.pdf
+2026_Mortezaei_MA-ECRs.pdf
+    Middle meningeal artery embolization versus standard of care for chronic subdural hematoma: Meta-analysis of randomized controlled trials
+    DOI 10.1177/19714009251389579 | PMID 41118661 | PMC12540358 | GRATUITO
+
+2025_Chen_MA-ECRs-AJNR.pdf
+    Middle Meningeal Artery Embolization for Nonacute Subdural Hematoma: A Meta-Analysis of Large Randomized Controlled Trials
+    DOI 10.3174/ajnr.A8781 | PMID 40204352 | PMC12633659 | GRATUITO
+
+2026_Palmiero_RS-agentes.pdf
     Embolic Agents for Middle Meningeal Artery Embolization in Chronic Subdural Hematoma: a Systematic Review and Comparative Pooled Analysis
     DOI 10.1007/s00062-025-01605-5 | PMID 41428034 | PAGO
 
-[A] 2025_Salem_coorte-agentes.pdf
+2025_Salem_coorte-agentes.pdf
     Embolic Materials' Comparison in Meningeal Artery Embolization for Chronic Subdural Hematomas: Multicenter Propensity Score-Matched Analysis of 1070 Cases
     DOI 10.1227/neu.0000000000003218 | PMID 39471085 | PAGO
 
-[A] 2026_Christie_coorte-pareada.pdf
+2026_Christie_coorte-pareada.pdf
     Comparative Efficacy of Embolic Agents for Single-Session Meningeal Artery Embolization and Surgical Evacuation: Evaluating Liquids, Particles, and Adjunct Coils
     DOI 10.1227/ons.0000000000002201 | PMID 42788742 | PAGO
 
 
-######## Referências/4_Metodo-nucleo/ ########
-(As 8 referências que sustentam o método. Já na pasta: Dias 2013, Perren 2026, Salanti 2018.)
+######## Referências/3_Metodo/ ########
+(Por que a comparação atual não responde, e a margem. Pasta vazia no momento.)
 
-[A] AAAA_Deeks_Cochrane-Handbook-cap10.pdf
-    Cochrane Handbook for Systematic Reviews of Interventions, cap. 10: Analysing data and undertaking meta-analyses (v6.5.1)
+AAAA_Deeks_Cochrane-Handbook-cap10.pdf
+    Cochrane Handbook for Systematic Reviews of Interventions, cap. 10: Analysing data and undertaking meta-analyses (versão vigente)
     Sem DOI | https://training.cochrane.org/handbook/current/chapter-10 | GRATUITO; salvar via "Imprimir > Salvar como PDF"; AAAA = ano da versão
 
-[A] 2002_Thompson_meta-regressao.pdf
-    How should meta-regression analyses be undertaken and interpreted?
-    DOI 10.1002/sim.1187 | PMID 12111920 | PAGO (Stat Med)
-
-[A] 2017_Fisher_interacoes-dentro-vs-entre-ensaios.pdf
+2017_Fisher_interacoes-dentro-vs-entre-ensaios.pdf
     Meta-analytical methods to identify who benefits most from treatments: daft, deluded, or deft approach?
     DOI 10.1136/bmj.j573 | PMID 28258124 | PMC5421441 | GRATUITO (BMJ/PMC)
 
-[A] 2020_Schandelmaier_ICEMAN.pdf
+2020_Schandelmaier_ICEMAN.pdf
     Development of the Instrument to assess the Credibility of Effect Modification Analyses (ICEMAN) in randomized controlled trials and meta-analyses
     DOI 10.1503/cmaj.200077 | PMID 32778601 | PMC7829020 | GRATUITO (PMC)
 
-[A] 2021_Rover_priors-poucos-estudos.pdf
-    On weakly informative prior distributions for the heterogeneity parameter in Bayesian random-effects meta-analysis
-    DOI 10.1002/jrsm.1475 | PMID 33486828 | GRATUITO (CC BY, Wiley)
-
-
-######## Referências/5_Metodo-apoio/ ########
-(Ferramentas padrão de revisão sistemática e certeza. Já na pasta: Turner 2015, CINeMA 2020.)
-
-[A] 2021_Page_PRISMA-2020.pdf
-    The PRISMA 2020 statement: an updated guideline for reporting systematic reviews
-    DOI 10.1136/bmj.n71 | PMID 33782057 | PMC8005924 | GRATUITO
-
-[A] 2019_Sterne_RoB2.pdf
-    RoB 2: a revised tool for assessing risk of bias in randomised trials
-    DOI 10.1136/bmj.l4898 | PMID 31462531 | BMJ (bloqueou o download automático)
-
-[B] 2016_Sterne_ROBINS-I.pdf
-    ROBINS-I: a tool for assessing risk of bias in non-randomised studies of interventions
-    DOI 10.1136/bmj.i4919 | PMID 27733354 | PMC5062054 | GRATUITO
-
-[A] 2011_Guyatt_GRADE-imprecisao.pdf
-    GRADE guidelines 6. Rating the quality of evidence--imprecision
-    DOI 10.1016/j.jclinepi.2011.01.012 | PMID 21839614 | PAGO
-
-[A] 2022_Zeng_GRADE-34-imprecisao.pdf
+2022_Zeng_GRADE-34-imprecisao.pdf
     GRADE Guidance 34: update on rating imprecision using a minimally contextualized approach
     DOI 10.1016/j.jclinepi.2022.07.014 | PMID 35934265 | PAGO
 
 
-######## Referências/6_Custo-e-valor-da-informacao/ ########
-(Opcional: só se o eixo de custo ou de valor da informação for mantido. Pasta vazia no momento.)
+######## Não são PDFs, mas precisam ser consultados ########
+- ClinicalTrials.gov: RADIANT (NCT07541404) e NCT07757113; busca documentada (data e termos) também no ICTRP e no ChiCTR.
+- PROSPERO e OSF: revisões sobrepostas.
 
-[C] 2025_Findlay_limiares-de-custo-EAMM.pdf
-    Cost-minimizing thresholds and recurrence rates in surgical evacuation with adjunctive middle meningeal artery embolization versus evacuation alone
-    DOI 10.3171/2024.7.JNS24200 | PMID 39671595 | PAGO (J Neurosurg)
-
-[C] 2004_Ades_EVSI.pdf
-    Expected value of sample information calculations in medical decision modeling
-    DOI 10.1177/0272989X04263162 | PMID 15090106 | PAGO (Med Decis Making)
+######## Sem referência identificada (buscar) ########
+- Custo brasileiro dos agentes embólicos (SUS e saúde suplementar).
+- MID para reoperação no HSDC (refazer a busca).
+- Referência metodológica de elicitação estruturada ou Delphi.

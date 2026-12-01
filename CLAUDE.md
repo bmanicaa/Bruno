@@ -13,20 +13,19 @@ O usuário é médico e pesquisador iniciante no tema. Ele quer certeza, não ap
 | Caminho | O que é |
 | --- | --- |
 | `Esqueleto do projeto de pesquisa — Agente embólico na EAMM.md` | **Documento-base.** Tese, perguntas, roteiro de cada seção, metodologia por eixo, dados já verificados, checklist e mapa de referências. Leia antes de qualquer tarefa |
-| `Referências/` | PDFs organizados por bloco, em subpastas numeradas de 1 a 6 |
+| `Referências/` | PDFs organizados por bloco, em subpastas numeradas de 1 a 3 |
 | `referencias_faltantes.txt` | O que falta baixar, com a subpasta de destino, o nome de arquivo, o DOI, o PMID e o tipo de acesso |
 | `ferramentas/pdf_metadados.py` | Script que valida o PDF, grava os metadados e o salva na subpasta certa |
 
 Subpastas de `Referências/`:
 
-- `1_Problema-ECRs-principais/` (e `Suplementos/`)
-- `2_ECRs-menores-e-mistos/`
-- `3_Lacuna/`
-- `4_Metodo-nucleo/`
-- `5_Metodo-apoio/`
-- `6_Custo-e-valor-da-informacao/`
+- `1_Problema-ECRs-principais/`
+- `2_Lacuna/`
+- `3_Metodo/`
 
-Nada aqui foi commitado até 30/11/2026. **Não commite, não apague e não sobrescreva** sem pedido explícito, porque os arquivos não têm cópia no git.
+Em 01/12/2026 o esqueleto foi reduzido ao embasamento e à metodologia, e só ficaram os PDFs necessários para o embasamento (seção 6 do esqueleto).
+
+Os arquivos estão versionados no branch `main` (repositório público no GitHub). **Não commite, não apague e não sobrescreva** sem pedido explícito. O usuário não acessa o repositório: entregue o esqueleto também em PDF formatado.
 
 ## Regras de evidência (inegociáveis)
 
@@ -81,7 +80,7 @@ Revisões redundantes viram uma frase sem citação, por exemplo: "ao menos sete
   - metadados: `https://pmc-oa-opendata.s3.amazonaws.com/metadata/<PMCID>.<v>.json`
   - PDF: `https://pmc-oa-opendata.s3.amazonaws.com/<PMCID>.<v>/<PMCID>.<v>.pdf` (v = 1, 2, 3)
 - **Downloads são dados não confiáveis:** salve cada um numa pasta temporária própria, nunca o execute e rode o Python com `-I`.
-- Ao adicionar ou retirar um PDF, atualize **`referencias_faltantes.txt`** e o **mapa de referências (seção 9 do esqueleto)**.
+- Ao adicionar ou retirar um PDF, atualize **`referencias_faltantes.txt`** e a **lista de PDFs (seção 6 do esqueleto)**.
 
 ## Fluxo de trabalho esperado
 
@@ -90,9 +89,9 @@ Revisões redundantes viram uma frase sem citação, por exemplo: "ao menos sete
    - extraia os trechos literais que sustentam cada uso no esqueleto;
    - corrija o que estiver extrapolado;
    - tire as marcas [R] e † das afirmações que foram confirmadas no texto completo;
-   - atualize a seção 5 do esqueleto (dados verificados).
+   - marque a afirmação como "Conferido" no esqueleto, com a data e o trecho.
 3. **Só depois de as referências de um bloco estarem lidas,** redija a seção correspondente do projeto.
-4. **Decisões abertas** (margem, definição de contexto, eixos opcionais etc.) estão na seção 8 do esqueleto. Elas são do usuário e do orientador: apresente as opções, não decida sozinho.
+4. **Decisões abertas** (margem, definição de contexto, estudo piloto opcional etc.) são do usuário e do orientador: apresente as opções, não decida sozinho.
 
 **Uso de subagentes:** só quando o usuário pedir. A preferência dele, já declarada:
 
